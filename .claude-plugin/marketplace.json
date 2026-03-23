@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "code-lingo",
+  "description": "Language learning companion for Claude",
+  "owner": {
+    "name": "Jeff Yu"
+  },
+  "plugins": [
+    {
+      "name": "code-lingo",
+      "description": "Learn any language naturally while working with Claude. Provides real-time language tips without interrupting your workflow.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Jeff Yu"
+      },
+      "homepage": "https://github.com/huiyu/code-lingo",
+      "category": "workflow"
+    }
+  ]
+}

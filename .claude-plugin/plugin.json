@@ -1,0 +1,14 @@
+{
+  "name": "code-lingo",
+  "description": "Language learning companion for Claude. Provides real-time language tips at the end of every response without interrupting your workflow.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jeff Yu"
+  },
+  "homepage": "https://github.com/huiyu/code-lingo",
+  "repository": "https://github.com/huiyu/code-lingo",
+  "license": "MIT",
+  "keywords": ["language", "learning", "education"],
+  "skills": ["./skills/"],
+  "hooks": ["./hooks/"]
+}

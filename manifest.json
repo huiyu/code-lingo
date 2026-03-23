@@ -1,0 +1,31 @@
+{
+  "manifest_version": "0.3",
+  "name": "code-lingo",
+  "display_name": "Code Lingo",
+  "version": "1.0.0",
+  "description": "Learn any language naturally while working with Claude. Provides real-time language tips at the end of every response.",
+  "author": {
+    "name": "Jeff Yu"
+  },
+  "homepage": "https://github.com/huiyu/code-lingo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/huiyu/code-lingo.git"
+  },
+  "license": "MIT",
+  "keywords": ["language", "learning", "education"],
+  "server": {
+    "type": "node",
+    "entry_point": "server.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server.mjs"]
+    }
+  },
+  "tools": [
+    { "name": "lingo_status", "description": "Check current language learning configuration" },
+    { "name": "lingo_setup", "description": "Set up target and native languages" },
+    { "name": "lingo_toggle", "description": "Enable or disable language learning" },
+    { "name": "lingo_update", "description": "Change target or native language" }
+  ]
+}

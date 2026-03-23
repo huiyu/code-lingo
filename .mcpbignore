@@ -1,0 +1,7 @@
+.git
+.claude-plugin
+hooks
+skills
+hook.py
+README.zh-CN.md
+*.mcpb
