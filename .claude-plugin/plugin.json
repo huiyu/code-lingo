@@ -9,6 +9,5 @@
   "repository": "https://github.com/huiyu/code-lingo",
   "license": "MIT",
   "keywords": ["language", "learning", "education"],
-  "skills": ["./skills/"],
-  "hooks": ["./hooks/"]
+  "skills": ["./skills/"]
 }
